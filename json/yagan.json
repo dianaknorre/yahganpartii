@@ -1,0 +1,940 @@
+[
+	{
+		"id": "1",
+		"type": "book",
+		"language": "French",
+		"original-publisher": "Maisonneuve frères & C. Leclerc",
+		"original-publisherplace": "Paris, France",
+		"publisher": "Maisonneuve frères & C. Leclerc",
+		"publisherplace": "Paris",
+		"title": "Grammaire de la langue jâgane",
+		"URL": "https://archive.org/details/bub_gb_4V1IAAAAYAAJ",
+		"author": [
+			{
+				"family": "Adam",
+				"given": "Lucien"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1885"
+				]
+			]
+		},
+		"original-date": {
+			"dateparts": [
+				[
+					"1885"
+				]
+			]
+		}
+	},
+	{
+		"id": "2",
+		"type": "book",
+		"language": "Spanish",
+		"publisher": "Talleres Gráficos de la Compañía General de Fósforos",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "Los Shelknam, Indígenas de la Tierra del Fuego",
+		"author": [
+			{
+				"family": "Beauvoir",
+				"given": "José Maria"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1915"
+				]
+			]
+		}
+	},
+	{
+		"id": "3",
+		"type": "chapter",
+		"collection-title": "Cambridge Language Surveys",
+		"container-title": "Languages of the Andes",
+		"language": "English",
+		"page": "567-578",
+		"publisher": "Cambridge University Press",
+		"publisherplace": "Cambridge, England",
+		"title": "Yahgan",
+		"URL": "https://www.scribd.com/document/68150476/Languages-of-the-Andes#page=594",
+		"author": [
+			{
+				"family": "Adelaar",
+				"given": "Willem F. H."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2004",
+					10,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "4",
+		"type": "article-journal",
+		"container-title": "Onomázein",
+		"issue": "5",
+		"language": "Spanish",
+		"page": "233–241",
+		"publisherplace": "Santiago, Chile",
+		"title": "En torno a la estructura fonológica del yagán: Fonología de la palabra",
+		"author": [
+			{
+				"family": "Aguilera F.",
+				"given": "Oscar E."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2000"
+				]
+			]
+		}
+	},
+	{
+		"id": "5",
+		"type": "book",
+		"language": "Spanish",
+		"number-of-pages": "368",
+		"publisher": "Imp. del Departamento Nacional de Agricultura",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "Expedición austral argentina: Informes preliminares",
+		"author": [
+			{
+				"family": "Bove",
+				"given": "Giacomo"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1883"
+				]
+			]
+		}
+	},
+	{
+		"id": "6",
+		"type": "article-journal",
+		"container-title": "Bulletins de la Société d'Anthropologie de Paris",
+		"issue": "7",
+		"language": "French",
+		"page": "169-184",
+		"title": "Moeurs et Coutumes des Fuéguiens",
+		"volume": "3",
+		"author": [
+			{
+				"family": "Bridges",
+				"given": "Thomas"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1884"
+				]
+			]
+		}
+	},
+	{
+		"id": "7",
+		"type": "article-journal",
+		"container-title": "The Journal of the Anthropological Institute of Great Britain and Ireland",
+		"language": "English",
+		"page": "53-80",
+		"title": "A Few Notes on the Structure of Yahgan",
+		"volume": "23",
+		"author": [
+			{
+				"family": "Bridges",
+				"given": "Thomas"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1894"
+				]
+			]
+		}
+	},
+	{
+		"id": "8",
+		"type": "book",
+		"language": "English",
+		"number-of-pages": "664",
+		"publisher": "Missionsdruckerei St. Gabriel",
+		"publisherplace": "Ushuaia, Tierra del Fuego, Argentina",
+		"title": "YAMANA-ENGLISH A DICTIONARY OF THE SPEECH OF TIERRA DEL FUEGO",
+		"URL": "https://archive.org/details/YAMANA-ENGLISHA/mode/2up",
+		"author": [
+			{
+				"family": "Bridges",
+				"given": "Thomas"
+			}
+		],
+		"editor": [
+			{
+				"family": "Hestermann",
+				"given": "Ferdinand"
+			},
+			{
+				"family": "Gusinde",
+				"given": "Martin"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1933"
+				]
+			]
+		}
+	},
+	{
+		"id": "9",
+		"type": "chapter",
+		"container-title": "Trabajos del cuarto Congreso Científico (1º Pan-Americano)",
+		"language": "Spanish",
+		"original-publisher": "Impr. \"Barcelona\"",
+		"page": "331-404",
+		"publisherplace": "Barcelona, Spain",
+		"title": "La geografía de la Tierra del Fuego y noticias de la antropología y etnografía de sus habitantes",
+		"volume": "11",
+		"author": [
+			{
+				"family": "Cañas Pinochet",
+				"given": "Alejandro"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1908"
+				]
+			]
+		}
+	},
+	{
+		"id": "10",
+		"type": "chapter",
+		"container-title": "Revista chilena de historia y geografía",
+		"language": "Spanish",
+		"original-publisher": "Universitaria",
+		"page": "287-352, 5-51",
+		"publisherplace": "Santiago, Chile",
+		"title": "Los indios del Archipiélago Fueguino",
+		"volume": "9-10",
+		"author": [
+			{
+				"family": "Coiazzi",
+				"given": "Antonio"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1914"
+				]
+			]
+		}
+	},
+	{
+		"id": "11",
+		"type": "paper-conference",
+		"container-title": "Verhandlung des XVI. Internationalen Amerikanisten-Kongreßes",
+		"event-place": "Wien",
+		"event-title": "XVI. Internationaler Amerikanister-Kongreß",
+		"language": "French",
+		"page": "651-654",
+		"publisher": "Wien/Leipzig",
+		"title": "Note sur un vocabulaire complet de la langue Yahgane",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Denucé",
+				"given": "J."
+			}
+		],
+		"editor": [
+			{
+				"family": "Heger",
+				"given": "Franz"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1908",
+					9,
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "12",
+		"type": "chapter",
+		"container-title": "Narrative of the surveying voyages of His Majesty's ships Adventure and Beagle, between the years 1826 and 1836, describing their examination of the southern shores of South America, and the Beagle's circumnavigation of the globe",
+		"language": "English",
+		"page": "135-141",
+		"publisher": "LONDON: HENRY COLBURN, GREAT MARLBOROUGH STREET",
+		"title": "Fuegian Vocabulary, &c.",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Fitz-Roy",
+				"given": "Robert"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1839"
+				]
+			]
+		}
+	},
+	{
+		"id": "13",
+		"type": "paper-conference",
+		"container-title": "Proceedings of the Nineteenth International Congress of Americanists",
+		"event-place": "Washington, USA",
+		"event-title": "Nineteenth International Congress of Americanists",
+		"language": "English",
+		"page": "420-431",
+		"publisher": "Washington",
+		"title": "The Alaculoofs And Yahgans, The World's Southernmost Inhabitants",
+		"author": [
+			{
+				"family": "Furlong",
+				"given": "Charles Wellington"
+			}
+		],
+		"editor": [
+			{
+				"family": "Hodge",
+				"given": "F. W."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1915",
+					12,
+					27
+				]
+			]
+		}
+	},
+	{
+		"id": "14",
+		"type": "article-journal",
+		"container-title": "International Journal of American Linguistics",
+		"issue": "4",
+		"language": "Spanish",
+		"page": "421-424",
+		"publisher": "University of Chicago Press",
+		"title": "Hacia una morfología verbal del Yagan",
+		"volume": "51",
+		"author": [
+			{
+				"family": "Golbert de Goodbar",
+				"given": "Perla"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1985"
+				]
+			]
+		}
+	},
+	{
+		"id": "15",
+		"type": "article-journal",
+		"container-title": "Nueva Revista del Pacífico",
+		"issue": "36",
+		"language": "Spanish",
+		"page": "139-153",
+		"publisherplace": "Valparaíso, Chile",
+		"title": "Sobre algunos fenómenos de Fonología de la frase en el Yagan",
+		"volume": "33",
+		"author": [
+			{
+				"family": "Guerra Eissmann",
+				"given": "Ana María"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1988"
+				]
+			],
+			"season": "1991"
+		}
+	},
+	{
+		"id": "16",
+		"type": "article-journal",
+		"container-title": "Journal de la Société des américanistes",
+		"language": "German",
+		"page": "27-41",
+		"publisher": "Missionsdruckerei St. Gabriel",
+		"title": "ZUR TRANSKRIPTIONSFRAGE DES YAGAN (FEUERLAND)",
+		"volume": "10",
+		"author": [
+			{
+				"family": "Hestermann",
+				"given": "Ferdinand"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1913"
+				]
+			]
+		}
+	},
+	{
+		"id": "17",
+		"type": "article-journal",
+		"container-title": "Revista de la facultad de humanidades y ciencias, Montevideo",
+		"language": "Spanish",
+		"page": "193-223, 121-142",
+		"publisher": "Facultad de humanidades y ciencias, Montevideo",
+		"publisherplace": "Montevideo, Uruguay",
+		"title": "Apuntes comparados sobre la lengua de los yaganes (Tierra del fuego)",
+		"volume": "10-11",
+		"author": [
+			{
+				"family": "Holmer",
+				"given": "Niels M."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1953"
+				]
+			],
+			"season": "1954"
+		}
+	},
+	{
+		"id": "18",
+		"type": "article-journal",
+		"container-title": "Bulletins et Mémoires de la Société d'Anthropologie de Paris",
+		"DOI": "10.3406/bmsap.1885.6372",
+		"issue": "1",
+		"language": "French",
+		"page": "200–215",
+		"title": "Sur l'état actuel des Fuégiens de l'archipel du cap Horn",
+		"URL": "https://www.persee.fr/doc/bmsap_0301-8644_1885_num_8_1_6372",
+		"volume": "8",
+		"author": [
+			{
+				"family": "Hyades",
+				"given": "P."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1885"
+				]
+			]
+		}
+	},
+	{
+		"id": "19",
+		"type": "article-journal",
+		"container-title": "Bulletins et Mémoires de la Société d'Anthropologie de Paris",
+		"DOI": "10.3406/bmsap.1887.5311",
+		"issue": "1",
+		"language": "French",
+		"page": "327–345",
+		"title": "Ethnographie des Fuégiens",
+		"URL": "https://www.persee.fr/doc/bmsap_0301-8644_1887_num_10_1_5311",
+		"volume": "10",
+		"author": [
+			{
+				"family": "Hyades",
+				"given": "P."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1887"
+				]
+			]
+		}
+	},
+	{
+		"id": "20",
+		"type": "article-journal",
+		"container-title": "Bulletins et Mémoires de la Société d'Anthropologie de Paris",
+		"DOI": "10.3406/bmsap.1885.6396",
+		"issue": "1",
+		"language": "French",
+		"page": "462–463",
+		"title": "La rougeole chez les Fuégiens",
+		"URL": "https://www.persee.fr/doc/bmsap_0301-8644_1885_num_8_1_6396",
+		"volume": "8",
+		"author": [
+			{
+				"family": "Hyades",
+				"given": "P."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1885"
+				]
+			]
+		}
+	},
+	{
+		"id": "21",
+		"type": "article-journal",
+		"container-title": "Bulletins et Mémoires de la Société d'Anthropologie de Paris",
+		"language": "French",
+		"page": "147-168",
+		"title": "Contribution à l'ethnographie fuégienne",
+		"author": [
+			{
+				"family": "Hyades",
+				"given": "P."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1884"
+				]
+			]
+		}
+	},
+	{
+		"id": "22",
+		"type": "book",
+		"publisher": "Gauthier-Villars et fils",
+		"title": "Mission scientifique du cap Horn, 1882-1883. T. VII. Anthropologie, ethnographie.",
+		"URL": "https://books.google.fr/books?id=LXBYQwAACAAJ",
+		"volume": "7",
+		"author": [
+			{
+				"family": "Hyades",
+				"given": "P."
+			},
+			{
+				"family": "Deniker",
+				"given": "Joseph"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1891"
+				]
+			]
+		}
+	},
+	{
+		"id": "23",
+		"type": "article-journal",
+		"container-title": "Anthropos",
+		"issue": "3/4",
+		"language": "German",
+		"page": "466-476",
+		"publisher": "Nomos Verlagsgesellschaft mbH & Co. KG",
+		"title": "Die fünf Dialekte in der Sprache der Yamana auf Feuerland",
+		"volume": "22",
+		"author": [
+			{
+				"family": "Koppers",
+				"given": "P. W."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1927"
+				]
+			]
+		}
+	},
+	{
+		"id": "24",
+		"type": "book",
+		"language": "English",
+		"number-of-pages": "774",
+		"original-publisher": "London, Walton and Maberly",
+		"title": "Elements of comparative philology",
+		"author": [
+			{
+				"family": "Latham",
+				"given": "Robert Gordon"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1862"
+				]
+			]
+		}
+	},
+	{
+		"id": "25",
+		"type": "chapter",
+		"container-title": "Boletín Del Instituto Geográfico Argentino",
+		"language": "Spanish",
+		"page": "163-165",
+		"publisher": "Libreria, imprenta y encuadernación de Jacobo Peuser.",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "Vocabulario Yagan, por el Guardia marina D. Juan M. Noguera",
+		"volume": "5",
+		"author": [
+			{
+				"family": "Noguera",
+				"given": "D. Juan M."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1884"
+				]
+			]
+		}
+	},
+	{
+		"id": "26",
+		"type": "book",
+		"language": "Spanish",
+		"number-of-pages": "77",
+		"publisherplace": "Buenos Aires,",
+		"title": "Sobre el idioma de los Yamana de Wulaia (Isla Navarino)",
+		"author": [
+			{
+				"family": "Outes",
+				"given": "Felix Faustino"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1926"
+				]
+			]
+		}
+	},
+	{
+		"id": "27",
+		"type": "book",
+		"language": "German",
+		"number-of-pages": "266",
+		"publisher": "B.G. Teubner",
+		"publisherplace": "Leipzig",
+		"title": "Glossar der feuerländischen Sprache",
+		"author": [
+			{
+				"family": "Platzmann",
+				"given": "Julius"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1882"
+				]
+			]
+		}
+	},
+	{
+		"id": "28",
+		"type": "article-journal",
+		"container-title": "Revista de lingüística teórica y aplicada",
+		"language": "Spanish",
+		"page": "107-122",
+		"publisher": "Universidad de Concepción, Facultad de Educación Humanidades y Arte, Concepción",
+		"title": "Fonemas yámana (yagán). Estructura fonológica de la palabra",
+		"volume": "37",
+		"author": [
+			{
+				"family": "Poblete Mendoza",
+				"given": "María Teresa"
+			},
+			{
+				"family": "Salas",
+				"given": "Adalberto"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1999"
+				]
+			]
+		}
+	},
+	{
+		"id": "29",
+		"type": "article-journal",
+		"container-title": "Revista de lingüística teórica y aplicada",
+		"language": "Spanish",
+		"page": "147-170",
+		"title": "El fonetismo del yámana o yagán: una nota en lingüística de salvataje",
+		"volume": "28",
+		"author": [
+			{
+				"family": "Salas",
+				"given": "Adalberto"
+			},
+			{
+				"family": "Valencia",
+				"given": "Alba"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1990"
+				]
+			]
+		}
+	},
+	{
+		"id": "30",
+		"type": "chapter",
+		"container-title": "Anales de la Sociedad Científica Argentina",
+		"language": "Spanish",
+		"page": "132-146",
+		"publisher": "Sociedad Científica Argentina",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "Apuntes Filológicos sobre las lenguas de la Tierra del Fuego",
+		"volume": "18",
+		"author": [
+			{
+				"family": "Spegazzini",
+				"given": "Carlos"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1884"
+				]
+			]
+		}
+	},
+	{
+		"id": "31",
+		"type": "paper-conference",
+		"container-title": "III CONGRESO ARGENTINO DE AMERICANISTAS",
+		"event-title": "III CONGRESO ARGENTINO DE AMERICANISTAS",
+		"language": "Spanish",
+		"page": "485-499",
+		"publisher": "Sociedad Argentina de Americanistas",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "ENOO Y GUAÏCARO: DOS ENTIDADES LINGÜÍSTICAS PROBLEMATICAS DE LA PATAGONIA AUSTRAL",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Viegas Barros",
+				"given": "J. Pedro"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1999"
+				]
+			]
+		}
+	},
+	{
+		"id": "32",
+		"type": "paper-conference",
+		"container-title": "XV Congreso de la Sociedad Argentina de Lingüística",
+		"event-place": "Buenos Aires, Argentina",
+		"event-title": "XV Congreso de la Sociedad Argentina de Lingüística",
+		"language": "Spanish",
+		"page": "1-18",
+		"publisher": "CONICET / Universidad de Buenos Aires, Instituto de Lingüística",
+		"title": "Los numerales de la lengua Yagan",
+		"author": [
+			{
+				"family": "Viegas Barros",
+				"given": "J. Pedro"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2016",
+					5,
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "33",
+		"type": "book",
+		"language": "Spanish",
+		"number-of-pages": "190",
+		"publisher": "Mondragón",
+		"publisherplace": "Buenos Aires, Argentina",
+		"title": "Voces en el viento Raíces lingüísticas de la Patagonia",
+		"author": [
+			{
+				"family": "Viegas Barros",
+				"given": "J. Pedro"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2005"
+				]
+			]
+		}
+	},
+	{
+		"id": "34",
+		"type": "article-journal",
+		"container-title": "Cuadernos del Instituto Nacional de Antropología y Pensamiento Latinoamericano",
+		"language": "Spanish",
+		"page": "167–184",
+		"title": "La clasificación de las lenguas patagónicas. Revisión de la tesis del grupo lingüístico \"andino meridional\" de Joseph H. Greenberg",
+		"volume": "15",
+		"author": [
+			{
+				"family": "Viegas Barros",
+				"given": "J. Pedro"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1994"
+				]
+			]
+		}
+	},
+	{
+		"id": "35",
+		"type": "article-journal",
+		"container-title": "Boletín de la Academia Argentina de Letras",
+		"language": "Spanish",
+		"page": "637-663",
+		"title": "Glosario Yamana de fines del siglo XVIII",
+		"volume": "8",
+		"author": [
+			{
+				"family": "Vignati",
+				"given": "Milciades Alejo"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1940"
+				]
+			]
+		}
+	},
+	{
+		"id": "36",
+		"type": "article-journal",
+		"container-title": "Göttingsche Gelehrte Anzeigen",
+		"language": "German",
+		"page": "336-376",
+		"title": "Glossar der Feuerländischen Sprache von Julius Platzmann",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Garbe",
+				"given": "Richard",
+				"non-dropping-particle": "von"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"1883"
+				]
+			]
+		}
+	},
+	{
+		"id": "37",
+		"type": "article-journal",
+		"container-title": "Linguistic Discovery",
+		"issue": "1",
+		"language": "English",
+		"page": "1-12",
+		"section": "4",
+		"title": "What Does Digital Technology Have to Do with Yaghan?",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Grenoble",
+				"given": "Lenore A."
+			},
+			{
+				"family": "Whaley",
+				"given": "Lindsay J."
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2002"
+				]
+			]
+		}
+	},
+	{
+		"id": "38",
+		"type": "article-journal",
+		"container-title": "AIBR. Revista de Antropología Iberoamericana",
+		"issue": "1",
+		"language": "Spanish",
+		"page": "99-126",
+		"publisher": "Antropólogos Iberoamericanos en Red.",
+		"publisherplace": "Madrid, Spain",
+		"title": "¿A qué grupo étnico perteneció la misteriosa tribu enoo (Estrecho de Magallanes, 1599)?",
+		"volume": "20",
+		"author": [
+			{
+				"family": "Williams",
+				"given": "David"
+			}
+		],
+		"issued": {
+			"dateparts": [
+				[
+					"2015"
+				]
+			]
+		}
+	}
+]

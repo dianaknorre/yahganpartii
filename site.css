@@ -1,0 +1,62 @@
+Body {
+	background-color: #F0F0FF ;
+	color: #15153B ;
+	font-size: 18px
+      }
+
+.navbar {
+	background-color: #22223D;
+	overflow: hidden;
+        }
+
+.navbar-header a:link {
+	color: #ADADFF;
+        }
+
+.navbar-header a:hover {
+	color: white;
+	background-color: #5A5A9C;
+        }
+
+.item a:link {
+	color: #ADADFF;
+        }
+
+.item a:hover {
+	color: #3030D9;
+        }
+.item a.active {
+   background-color: #C3CFE8;
+      }
+
+.panel-footer {
+    background-color: #d9edf7
+}
+
+#pagetable {
+    display: flex;
+    flex-direction: row;
+}
+
+#el {
+    font-size: 32px;
+}
+
+#aboutisms {
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center
+}
+
+#scores {
+    margin-left: 50%
+}
+
+#peeplist {
+    list-style-type: none;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+
